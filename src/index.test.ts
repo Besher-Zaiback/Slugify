@@ -48,4 +48,8 @@ describe("slugify", () => {
   it("removes accented characters", () => {
     expect(slugify("Café au lait")).toBe("café-au-lait");
   });
+
+  it("throws error if input is not a string", () => {
+    expect(() => slugify(123 as unknown as string)).toThrow(TypeError);
+  });
 });
