@@ -2,10 +2,11 @@
   "name": "slugify",
   "version": "1.0.0",
   "description": "A small TypeScript library that converts text into URL-friendly slugs.",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc",
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "jest",
     "lint": "eslint src/"
   },
   "repository": {
@@ -21,6 +22,9 @@
   },
   "homepage": "https://github.com/Besher-Zaiback/Slugify#readme",
   "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.6",
     "typescript": "^5.9.3"
   }
 }
